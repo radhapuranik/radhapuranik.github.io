@@ -2,6 +2,13 @@
 // To use it on a page, add this before </body>:
 //   <script src="/track.js" defer></script>
 (function () {
+  // Opening any page with ?notrack stops counting this browser for good.
+  // "skipgc" is GoatCounter's own opt-out setting, so count.js respects it too.
+  if (new URLSearchParams(location.search).has('notrack')) {
+    try { localStorage.setItem('skipgc', 't'); } catch (e) {}
+    return;
+  }
+
   var marks = [1, 5, 10, 20, 30]; // seconds the page has been visible
   var path = location.pathname.replace(/index\.html$/, '').replace(/(.)\/$/, '$1');
   var name = path === '/' ? 'home' : path.slice(1);

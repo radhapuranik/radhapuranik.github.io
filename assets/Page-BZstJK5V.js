@@ -1,0 +1,1 @@
+import{r as e,t}from"./Footer-DRIaU_PS.js";import{t as n}from"./jsx-runtime-8sMWPGO7.js";var r=n();function i({bare:n=!1,className:i,children:a}){return(0,r.jsxs)(`main`,{className:i,children:[(0,r.jsx)(e,{}),n?a:(0,r.jsx)(`div`,{className:`page`,children:a}),(0,r.jsx)(t,{})]})}export{i as t};
